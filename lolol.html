@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Prophet - Owls Sighted</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+    body {
+        background: #f2efe8 url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+        font-family: 'IM Fell English SC', serif;
+        margin: 0;
+        padding: 20px;
+        color: #111;
+    }
+    .container {
+        max-width: 900px;
+        margin: auto;
+        border: 5px solid black;
+        padding: 15px;
+        background-color: #f8f4ed;
+        position: relative;
+        overflow: hidden;
+    }
+    header {
+        font-family: 'Cinzel Decorative', serif;
+        text-align: center;
+        font-size: 60px;
+        border-bottom: 3px solid black;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+        position: relative;
+    }
+    .headline {
+        font-size: 48px;
+        text-align: center;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: 20px 0;
+    }
+    .subheadline {
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .image-section {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+        margin: 20px 0;
+    }
+    .gif-owl {
+        width: 220px;
+        cursor: pointer;
+        border: 3px solid black;
+        transition: transform 0.3s ease;
+    }
+    .gif-owl:hover {
+        transform: scale(1.1);
+    }
+    .floating-gif {
+        position: absolute;
+        top: 10px;
+        right: -120px;
+        width: 120px;
+        animation: floatGif 12s linear infinite;
+        z-index: 2;
+    }
+    @keyframes floatGif {
+        0% { right: -150px; top: 10px; }
+        25% { right: 20%; top: 30px; }
+        50% { right: 50%; top: 0px; }
+        75% { right: 80%; top: 30px; }
+        100% { right: -150px; top: 10px; }
+    }
+
+    /* Ad Box Styling */
+    .ad-box {
+        flex: 1;
+        background: #f9f5e6; /* parchment tone */
+        border: 3px solid #3b2f2f;
+        padding: 15px;
+        font-size: 18px;
+        text-align: center;
+        box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    .ad-box h4 {
+        font-size: 22px;
+        font-family: 'Cinzel Decorative', serif;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        color: #2b1e1e;
+    }
+    .ad-box p {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    .ad-box img {
+        width: 100%;
+        max-height: 160px;
+        object-fit: cover;
+        border: 2px solid #2b1e1e;
+        margin-bottom: 10px;
+    }
+    .ad-extra {
+        font-size: 14px;
+        text-align: left;
+        margin-top: 10px;
+        line-height: 1.5;
+    }
+    .ad-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #5a2a0a;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .ad-link:hover {
+        color: #d35400;
+    }
+
+    /* Columns */
+    .columns {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    .column {
+        flex: 1;
+        font-size: 14px;
+        text-align: justify;
+        border-top: 2px solid black;
+        padding-top: 10px;
+    }
+    h3 {
+        cursor: pointer;
+        text-decoration: underline;
+    }
+    .expand {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease, background-color 0.5s ease;
+    }
+    .expand.active {
+        max-height: 500px;
+        background-color: #fff8d6;
+        padding: 10px 0;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            THE DAILY PROPHET
+            <img src="owl2.gif" alt="Floating Magic" class="floating-gif">
+        </header>
+        <div class="headline">Owls Sighted on Campus!</div>
+        <div class="subheadline">A Magical Gathering Confirmed – Students Stunned by Feathered Frenzy</div>
+        <div class="image-section">
+            <img src="owl.gif" alt="Flying Owl" class="gif-owl" id="owlImage">
+            <div class="ad-box">
+                <h4>Advertisement</h4>
+                <p><strong>From Muggles to Magicians:</strong><br>The Transformation Starts Here!</p>
+                <img src="potter1.gif" alt="Flying Wizard">
+                <div class="ad-extra">
+                    ✨ Learn real magic tricks<br>
+                    ✨ Join Hogwarts Prep Course<br>
+                    ✨ Get your first wand for FREE!<br>
+                    <a href="#" class="ad-link">Click here to enroll now →</a>
+                </div>
+            </div>
+        </div>
+        <div class="columns">
+            <div class="column">
+                <h3 id="exclusiveBtn">EXCLUSIVE REPORT</h3>
+                <div class="expand" id="exclusiveContent">
+                    Sources confirm multiple owls swooping across the Great Lawn at dawn. Witnesses describe the event as “majestic yet mysterious.” Is this a sign of a new magical alliance? Experts say the omens are positive.
+                </div>
+            </div>
+            <div class="column">
+                <h3 id="studentBtn">STUDENT REACTIONS</h3>
+                <div class="expand" id="studentContent">
+                    “I’ve never seen so many owls in my life!” exclaimed a third-year witch. Professors advise calm as speculation grows about secret messages being delivered among the owl flight. Hogwarts security is on alert.
+                </div>
+            </div>
+            <div class="column">
+                <h3 id="whatsnextBtn">WHAT’S NEXT?</h3>
+                <div class="expand" id="whatsnextContent">
+                    The Ministry remains silent, but rumors swirl of an upcoming event linked to the sighting. Could it be a new tournament? Or perhaps a clandestine meeting of magical leaders? Stay tuned for the truth behind the feathers.
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    // Expand/Collapse Sections
+    function toggleSection(btnId, contentId) {
+        document.getElementById(btnId).addEventListener('click', () => {
+            document.getElementById(contentId).classList.toggle('active');
+        });
+    }
+    toggleSection('exclusiveBtn', 'exclusiveContent');
+    toggleSection('studentBtn', 'studentContent');
+    toggleSection('whatsnextBtn', 'whatsnextContent');
+
+    // Owl GIF click -> Meme toggle
+    const owlImage = document.getElementById('owlImage');
+    let isOwl = true;
+
+    owlImage.addEventListener('click', () => {
+        if (isOwl) {
+            owlImage.src = 'https://i.imgflip.com/4/4t0m5.jpg';
+            isOwl = false;
+        } else {
+            owlImage.src = 'owl.gif';
+            isOwl = true;
+        }
+    });
+</script>
+</body>
+</html>
